@@ -3,7 +3,7 @@ message: "If you use this multi-omics framework in your research, please cite it
 title: "Omicgene: Multi-Omics Data Integration and Genomic Sequence Intelligence Framework"
 version: 1.0.0
 date-released: 2026-11-22
-url: "https://github.com/omicgene/omicgene"
+url: "https://github.com/omicgene/Antimicrobial"
 license: "MIT"
 type: software
 authors:
