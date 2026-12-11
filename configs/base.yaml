@@ -1,0 +1,12 @@
+project: antimicrobial
+seed: 42
+deterministic: true
+precision: bf16
+data:
+  root: ./data
+  num_workers: 8
+training:
+  batch_size: 32
+  learning_rate: 1.0e-4
+  weight_decay: 1.0e-2
+  max_epochs: 50

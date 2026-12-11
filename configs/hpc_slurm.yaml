@@ -1,0 +1,13 @@
+cluster:
+  partition: gpu
+  nodes: 1
+  gpus_per_node: 4
+  cpus_per_task: 16
+  mem_gb: 256
+  walltime: "48:00:00"
+distributed:
+  strategy: ddp
+  mixed_precision: bf16
+logging:
+  backend: wandb
+  project: antimicrobial

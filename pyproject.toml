@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "antimicrobial"
+version = "0.1.0"
+description = "Antimicrobial & Antimycobacterial Resistance (AMR) Genomics: ML, Deep Learning, and Curated Benchmarks"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Dar Rehan Rasool", email = "darrehanrasool@gmail.com" }]
+dependencies = [
+    "torch>=2.3.0",
+    "numpy>=1.26.0",
+    "scipy>=1.12.0",
+    "pyyaml>=6.0.1",
+    "pydantic>=2.7.0",
+]
+
+[project.optional-dependencies]
+hpc = [
+    "torch-geometric>=2.5.3",
+    "biopython>=1.84",
+    "pysam>=0.22.1",
+    "scikit-learn>=1.5.0",
+    "wandb>=0.17.0",
+]
+dev = [
+    "pytest>=8.2.0",
+    "ruff>=0.6.0",
+    "mypy>=1.11.0",
+    "types-PyYAML>=6.0.12",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_return_any = true
+disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

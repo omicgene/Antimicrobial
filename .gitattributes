@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.py text diff=python
+*.sh text eol=lf
+*.png binary
+*.pdf binary
